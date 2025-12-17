@@ -8,6 +8,7 @@ interface ConnectedUser {
 }
 
 // comment for Fix #1: Add heartbeat mechanism for WebSocket connections
+// introduce bug for issue #7
 class WebSocketManager {
   private io: Server | null = null;
   private connectedUsers: Map<string, ConnectedUser> = new Map();
