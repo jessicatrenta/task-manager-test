@@ -36,4 +36,5 @@ export const validateProject = (req: Request, res: Response, next: NextFunction)
 
   next();
 };
+// fix for issue #3
 // Fix for emoji validation
