@@ -7,6 +7,7 @@ interface ConnectedUser {
   connectedAt: Date;
 }
 
+// comment for Fix #1: Add heartbeat mechanism for WebSocket connections
 class WebSocketManager {
   private io: Server | null = null;
   private connectedUsers: Map<string, ConnectedUser> = new Map();
